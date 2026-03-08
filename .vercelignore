@@ -1,0 +1,12 @@
+data/
+node_modules/
+.git
+.gitignore
+README.md
+ARCHITECTURE.md
+INSTALLATION.md
+QUICKSTART.md
+PROJECT_SUMMARY.md
+COMPLETION_REPORT.md
+.DS_Store
+*.log
